@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="QZ12YKGqBOFescJVrU2I">
+    <mxGraphModel dx="1414" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3OzQopG17xf4FqWp344m-3" edge="1" parent="1" source="3OzQopG17xf4FqWp344m-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3OzQopG17xf4FqWp344m-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3OzQopG17xf4FqWp344m-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="374" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="3OzQopG17xf4FqWp344m-5" edge="1" parent="1" source="3OzQopG17xf4FqWp344m-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3OzQopG17xf4FqWp344m-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3OzQopG17xf4FqWp344m-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Mostrar mensaje: &quot;Porfavor ingrese una palabra: &quot;" vertex="1">
+          <mxGeometry height="150" width="179" x="324" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="3OzQopG17xf4FqWp344m-14" edge="1" parent="1" source="3OzQopG17xf4FqWp344m-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="3OzQopG17xf4FqWp344m-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3OzQopG17xf4FqWp344m-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Definir la variable cantidad_letras e igualarle la longitud de palabra_ingresada" vertex="1">
+          <mxGeometry height="120" width="170" x="329" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="3OzQopG17xf4FqWp344m-16" edge="1" parent="1" source="3OzQopG17xf4FqWp344m-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3OzQopG17xf4FqWp344m-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3OzQopG17xf4FqWp344m-13" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Mostrar mensaje: &quot;La palabra ingresada tiene &quot;, cantidad_letras, &quot; letras.&quot;&amp;nbsp;" vertex="1">
+          <mxGeometry height="150" width="179" x="324" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="3OzQopG17xf4FqWp344m-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Fin" vertex="1">
+          <mxGeometry height="80" width="80" x="373.5" y="880" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
